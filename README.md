@@ -1,2 +1,5 @@
-# DBAutomation_CS
-Data Engineer Automation Case Study
+
+# Data Quality Automation Framework
+
+Run tests with:
+pytest
